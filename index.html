@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egzaminy INF03 HTML</title>
+    <style>
+        body {
+            background-color: lightgoldenrodyellow;
+        }
+        div {
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+        h2 {
+            color: black;
+            border: 1px solid black;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: rgba(255, 239, 186, 0.466);
+            transition: transform 0.30s ease, box-shadow 0.30s ease;
+            transform: translateZ(0);
+            cursor: pointer;
+        }
+        form {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            background-color: beige;
+            border-radius: 10px;
+            padding: 10px;
+            border: dashed 2.12px black;
+            transition: transform 0.30s ease, box-shadow 0.30s ease;
+            transform: translateZ(0);
+            cursor: pointer;
+        }
+        div {
+            box-shadow: 2px 2px 5px gray;
+        }
+        div {
+            border-radius: 10px;
+            transition: transform 0.40s ease, box-shadow 0.40s ease;
+            transform: translateZ(0);
+            cursor: pointer;
+        }
+
+        div:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+        }
+        h2:hover {
+            transform: scale(1.015);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+        }
+        form:hover {
+            transform: scale(1.015);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+        }
+    </style>
+</head>
+<body>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 01</h2>
+    <h3>Oblicz miesięczną ratę</h3>
+    <form>
+        <input type="checkbox" id="Kurs1" name="Kurs1">Kurs React.js<br>
+        <input type="checkbox" id="Kurs2" name="Kurs2">Kurs JavaScript<br>
+        <label for="LiczbaRat">Liczba rat: </label>
+        <input type="text" id="LiczbaRat" name="LiczbaRat" placeholder="Liczba rat"><br>
+        <select id="Miasta" name="Miasta"><br>
+            <option value="Katowice">Katowice</option>
+            <option value="Warszawa">Warszawa</option>
+            <option value="Lublin">Lublin</option>
+        <input type="submit" value="Oblicz"><br><br>
+        <p>Kurs odbędzie się w katowice. Koszt całkowity: 8000zł. Płacisz 10 rat po 800 zł</p>
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 02</h2>
+    <h3>Kalkulator kosztów montażu</h3>
+        <form>
+        <label for="Szerokosc">Szerokość pomieszczenia [m]: </label>
+        <input type="text" id="Szerokosc" name="Szerokosc" placeholder="4">
+        <label for="Dlugosc">Długość pomieszczenia [m]: </label>
+        <input type="text" id="Dlugosc" name="Dlugosc" placeholder="3"><br>
+        </form>
+        <p>Typ panelu</p><br>
+    <form>
+        <input type="radio" id="Panel1" name="Panel1">Panele laminowane<br>
+        <input type="radio" id="Panel2" name="Panel2">Panele winylowe<br>
+        <input type="radio" id="Panel3" name="Panel3">Panele podłogowa<br>
+        <input type="submit" value="Oblicz"><br><br>
+    </form>
+        <p>Pole powierzchni pomieszczenia: 12, koszt montażu 216</p><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 03</h2>
+    <form>
+        <input type="date">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 04</h2>
+        <form>
+        <label for="model">Model: </label>
+        <select>
+            <option value="0-23-45">0-23-45</option>
+            <option value="1-23-45">P-59-03</option>
+            <option value="2-23-45">T-02-44</option>
+            <option value="3-23-45">T-03-32</option>
+        </select>
+        <label for="Rozmiar">Rozmiar: </label>
+        <select>
+            <option value="33">33</option>
+            <option value="34">34</option>
+            <option value="35">35</option>
+            <option value="36">36</option>
+            <option value="37">37</option>
+            <option value="38">38</option>
+            <option value="39">39</option>
+            <option value="40">40</option>
+            <option value="41">41</option>
+            <option value="42">42</option>
+            <option value="43">43</option>
+        </select>
+        <label for="Liczba">Liczba par: </label>
+        <input type="number" id="Liczba" name="Liczba" placeholder="???">
+        <input type="submit" value="Zamów">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 06</h2>
+    <h3>Pozycyjne systemy liczbowe</h3>
+    <form>
+        <input type="text" placeholder="Wpisz liczbę dziesiętną">
+        <input type="submit" value="Przelicz na binary">
+    </form>
+    </div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 07</h2>
+        <form>
+        <h4>Podaj początek nazwy miasta</h4>
+        <input type="text" placeholder="Wpisz miasto">
+        <input type="submit" value="Szukaj">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 08</h2>
+            <form>
+            <label for="data">Data odbioru od: </label>
+            <input type="date" id="data" name="data">
+            <label for="do"> do: </label>
+            <input type="date" id="do" name="do">
+            <input type="submit" value="Wyszukaj">
+        </form><br><br></div>
+        <div style="background-color: bisque;">
+        <h2>Egzamin 09</h2>
+        <form>
+            <label for="Nazwisko">Nazwisko: </label>
+    <input type="text" id="Nazwisko" name="Nazwisko">
+    <label for="Imie">Imię: </label>
+    <input type="text" id="Imie" name="Imie">
+    <label for="Funkcja">Funkcja: </label>
+    <select id="Funkcja" name="Funkcja">
+        <option>uczestnik</option>
+        <option>organizator</option>
+        <option>przewodnik</option>
+        <option>zaopatrzeniowiec</option>
+        <option>ratownik</option>
+    </select>
+    <label for="Email">Email: </label>
+    <input type="email" id="Email" name="Email" value="@gmail.com">
+    <input type="submit" value="Dodaj">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 10</h2>
+    <form>
+        <input type="submit" value="Losuj nową parę graczy">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 11</h2>
+    <h3>Konkursowe nagrody</h3>
+    <form>
+        <input type="submit" value="Losuj nowe nagrody">
+    </form><br><br></div>
+    <div style="background-color: bisque;">
+    <h2>Egzamin 12</h2>
+        <form>
+        <h3>Wybierz rodzaj wypieków</h3>
+        <select name="wypieki" id="wypieki">
+            <option value="chleb">Chleb</option>
+            <option value="ciasto">Ciasto</option>
+            <option value="bułki">Bułki</option>
+            <option value="pączki">Pączki</option>
+            <option value="drożdżówki">Drożdżówki</option>
+        </select>
+        </form></div>
+</body>
